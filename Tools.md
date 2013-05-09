@@ -1,6 +1,6 @@
 Here are some of the tools that are part of the ProbCog toolbox. 
 
-Once you have completed the [[Getting started|ProbCog installation]], all of these tools will be located in the `/path/to/probcog/apps directory` (which, if you've set up your environment correctly, is within your system PATH).
+Once you have completed the [[Getting started tutorial|Getting started]], all of these tools will be located in the `/path/to/probcog/apps directory` (which, if you've set up your environment correctly, is within your system PATH).
 
 ## Relational Data 
 
