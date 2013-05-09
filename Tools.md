@@ -39,4 +39,4 @@ Once you have completed the [[Getting started|ProbCog installation]], all of the
 * `jython`/`pcjython` – Jython interpreter
 * `yprolog` – Prolog interpreter
 * `syprolog` – a simple yProlog interactive shell
-* `pmml2graphml` – converts .pmml networks (Bayesian network or BLN fragment network) to .graphml files that can be easily formatted for printing (e.g. using [http://www.yworks.com/en/products_yed_about.html yEd])
+* `pmml2graphml` – converts .pmml networks (Bayesian network or BLN fragment network) to .graphml files that can be easily formatted for printing (e.g. using [yEd](http://www.yworks.com/en/products_yed_about.html))
