@@ -1,10 +1,12 @@
   blnquery
 
-[[Image:BLNQuery.jpg  |thumb|right|upright=3.0|alt=university model|The BLN Query Tool]]
+[[File:http://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg]|thumb|right|upright=3.0||The BLN Query Tool]
+
+[[File:http://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg|center|thumb|100px|Sonnenblumen]]
 
 The BLN Query Tool is a convenient interface for inference in Bayesian logic networks: You select the the model components, have the option to edit them and specify the parameters of the inference task. All settings, and even context-specific data is saved, such that you can resume a query session at any time.
 
-== Editors ==
+## Editors 
 
 The tool lets you choose the BLN fragment network which you can alter using the "show" button (this starts the [[Network Editor]] with the currently selected fragment network).
 
@@ -23,7 +25,7 @@ Given these inputs one can choose an [[Inference Methods|inference method]] and 
 * a ground atom, e.g. foobar(X,Y)
 * the name of a predicate, e.g. foobar
 
-== Inference Parameters == 
+## Inference Parameters =
 
 * the maximum steps of the chosen inference method
 * the interval after how many steps progress information shall be printed
@@ -32,7 +34,7 @@ Given these inputs one can choose an [[Inference Methods|inference method]] and 
 * the possibility to save the inferred distributions for later comparison.
 * the possibility to compare the inferred distribution to a reference distribution.
 
-== Additional parameters ==
+## Additional parameters 
 
 An incomplete list of parameters that can be specified in the ''Add. Params'' input:
 
@@ -41,6 +43,6 @@ An incomplete list of parameters that can be specified in the ''Add. Params'' in
 * the option to save the created ground network (Add. Parameter -si)
 * the option to remove deterministic CPT columns by replacing 0s with low probability values (Add. Parameter -nodetcpt)
 
-== Running Inference ==
+## Running Inference 
 
 Once all the settings have been made, press the ''Inference'' button. While the actual algorithm is running, the tool window itself will be hidden as long as the job is running, while the output of the algorithm is written to the console for you to follow. At the beginning, the tools list the main input parameters for your convenience, and, at the end, the query tool additionally outputs the inference results to the console.
