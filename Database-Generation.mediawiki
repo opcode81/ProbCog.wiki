@@ -1,0 +1,17 @@
+The database generation tool creates BLOG and/or MLN databases for models based on a Jython generator script, making use of the ''datagen'' Python module. The program is run from the command line and expects the following parameters:
+
+  genDB [options] <Jython generator script> <output base filename> [parameters to pass on to generator script]
+
+The options one can pass to genDB include
+
+* <tt>-m</tt> to output an MLN database (.db)
+* <tt>-b</tt> to output a BLOG database (.blogdb)
+* <tt>-bm</tt> to output a basic MLN model (.basic.mln)
+* <tt>-bb</tt> to output basic BLN model declarations (.basic.blnd)
+
+At least one such option should be specified. The ''output base filename'' is the prefix of all output files (e.g. if it is "foo", then if -m is passed as an option, a file called "foo.db" will be generated).
+
+== See also == 
+
+* The tutorials on [[making existing data accessible]] and [[generating synthetic data]] explain how to create Jython generator scripts.
+* The [[BLN learning tutorial]] illustrates how the tool is used in practice
