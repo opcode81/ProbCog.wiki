@@ -1,6 +1,6 @@
-  blnlearn
+Start the tool from the command line with `blnlearn`.
 
-[[Image:BLNLearninTool.jpg  |thumb|right|upright=3.0|alt=university model|the BLN learning tool]]
+![The BLN Learning Tool](https://raw.github.com/wiki/opcode81/ProbCog/images/BLNLearn.jpg)
 
 The BLN learning tool learns the conditional probabilties and domains of random variables from a given training database and the fragment network. The tool allow you to invoke the actual BLN learning algorithms. Once you start the actual algorithm, the tool window itself will be hidden as long as the job is running, while the output of the algorithm is written to the console for you to follow. At the beginning, the tools list the main input parameters for your convenience, and, at the end, the query tool additionally outputs the inference results to the console.
 
@@ -14,6 +14,6 @@ By default, it is assumed that your model can make use of all the data that appe
 
 In the field ''Add. params'' you may specify additional parameters to pass on to [[BLNlearn]]; for example:
 
-* the option to apply uniform distribution by default (for CPT columns with no examples). (Add. Parameter: <tt>-ud</tt>)
-* the option to keep counts in the CPTs without normalization. (Add. Parameter: <tt>-nn</tt>)
-* the option to convert the learnt model to a Markov logic network (Add. Parameter <tt>-mln</tt>)
+* the option to apply uniform distribution by default (for CPT columns with no examples). (Add. Parameter: `-ud`)
+* the option to keep counts in the CPTs without normalization. (Add. Parameter: `-nn`)
+* the option to convert the learnt model to a Markov logic network (Add. Parameter `-mln`)
