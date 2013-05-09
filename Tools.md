@@ -27,7 +27,7 @@ Once you have completed the [[Getting started tutorial|Getting started]], all of
 
 ## Bayesian Networks
 
-* `bnquery` - [[Bayesian Network Query Tool]]
+* `bnquery` - the [[Bayesian Network Query Tool]], a graphical inference tool
 * Command-line tools:
  * `BNinfer` – inference tool
  * `BNsaveAs` – re-saves network files in different formats
