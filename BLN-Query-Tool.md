@@ -23,7 +23,7 @@ Given these inputs one can choose an [[Inference Methods|inference method]] and 
 * a ground atom, e.g. foobar(X,Y)
 * the name of a predicate, e.g. foobar
 
-## Inference Parameters =
+## Inference Parameters 
 
 * the maximum steps of the chosen inference method
 * the interval after how many steps progress information shall be printed
