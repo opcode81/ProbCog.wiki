@@ -12,7 +12,7 @@ You have the option to not only learn the parameters but also the fixed domains 
 
 By default, it is assumed that your model can make use of all the data that appears in the training database(s). If functions/predicates should appear in the data that are not considered in the model, an exception will be raised. If you simply want to ignore this, tick the option ''ignore data on undefined predicates''.
 
-In the field ''Add. params'' you may specify additional parameters to pass on to [[BLNlearn]]; for example:
+In the field ''Add. params'' you may specify additional parameters to pass on to [[BLNlearn|Tools]]; for example:
 
 * the option to apply uniform distribution by default (for CPT columns with no examples). (Add. Parameter: `-ud`)
 * the option to keep counts in the CPTs without normalization. (Add. Parameter: `-nn`)
