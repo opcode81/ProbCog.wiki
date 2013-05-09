@@ -1,8 +1,8 @@
-`blnquery`
-
-![The BLN Query Tool](https://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg)
+Start the tool from the command line with `blnquery`.
 
 The BLN Query Tool is a convenient interface for inference in Bayesian logic networks: You select the the model components, have the option to edit them and specify the parameters of the inference task. All settings, and even context-specific data is saved, such that you can resume a query session at any time.
+
+![The BLN Query Tool](https://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg)
 
 ## Editors 
 
