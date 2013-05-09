@@ -1,16 +1,14 @@
-  blnquery
+`blnquery`
 
-[[File:http://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg]|thumb|right|upright=3.0||The BLN Query Tool]
-
-[[File:http://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg|center|thumb|100px|Sonnenblumen]]
+![The BLN Query Tool](https://raw.github.com/wiki/opcode81/ProbCog/images/BLNQuery.jpg)
 
 The BLN Query Tool is a convenient interface for inference in Bayesian logic networks: You select the the model components, have the option to edit them and specify the parameters of the inference task. All settings, and even context-specific data is saved, such that you can resume a query session at any time.
 
 ## Editors 
 
-The tool lets you choose the BLN fragment network which you can alter using the "show" button (this starts the [[Network Editor]] with the currently selected fragment network).
+The tool lets you choose the BLN fragment network, which you can edit using the "show" button (this starts the [[Network Editor]] with the currently selected fragment network).
 
-The tool features integrated editors for the following files:
+The tool furthermore features integrated text editors for the following files:
 
 * the model declarations file
 * the logic description file
