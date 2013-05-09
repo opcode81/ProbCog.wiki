@@ -1,0 +1,25 @@
+== System Requirements ==
+
+* '''Supported platforms''':<br>The following platforms will work out of the box, but other platforms may work, too (see the readme file for more information)
+** Windows
+** Linux (i386 and AMD64)
+** MacOS X (32 and 64 bit)
+
+* '''Java''' 5 runtime environment (or newer)
+* '''Python''' 2 (version 2.5 or newer) with Tkinter installed.<br> Note: Tkinter is part of Python distributions by default on Windows. On Linux, use your package manager (e.g. on Ubuntu and Debian, the package is called "python-tk").
+
+== Software ==
+
+
+=== ProbCog Toolbox for Statistical Relational Learning and Reasoning === 
+
+* [http://www9.cs.tum.edu/~jain/dl.php?get=probcog Download the latest official release] (.tar.gz with source code and binaries) or get a checkout of the [http://www.github.com/opcode81/ProbCog development version from github]
+* Take a look at the [[Getting started]] tutorial for installation instructions.
+
+=== ROS Service for ProbCog Inference === 
+
+ROS package that provides an inference service for the Java-based inference methods for MLNs and BLNs (for use with the [http://ros.org Robot Operating System, ROS])
+
+* [http://www9.cs.tum.edu/~jain/dl.php?get=ros_probcog Download] (.tar.gz)
+* Extract the archive to an empty directory called ''probcog'' in your ROS workspace 
+* Read the README file to get started.
