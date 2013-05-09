@@ -1,0 +1,1 @@
+Start the tool from the command line with `netEd`.
