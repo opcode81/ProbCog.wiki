@@ -1,6 +1,6 @@
-  mlnquery
+Start the tool from the command line with `mlnquery`.
 
-[[Image:MLNQuery.jpg  |thumb|right|upright=3.0|alt=university model|The MLN query tool]]
+![The MLN Query Tool](https://raw.github.com/wiki/opcode81/ProbCog/images/MLNQuery.jpg)
 
 The MLN query tool is an interface to make inferences in a Markov logic network. The tool allows you to invoke the actual MLN inference algorithms of either the Python-based MLN engine or the Alchemy system. Once you start the actual algorithm, the tool window itself will be hidden as long as the job is running, while the output of the algorithm is written to the console for you to follow. At the beginning, the tools list the main input parameters for your convenience, and, at the end, the query tool additionally outputs the inference results to the console (so even if you are using the Alchemy system, there is not really a need to open the results file that is generated).
 
@@ -8,9 +8,9 @@ The tool features integrated editors for .db and .mln files. If you modify a fil
 
 Given these inputs one can choose an [[Inference Methods|inference method]] and infer the values of the variables stated a comma-separated list of queries, where a query can be any one of the following:
 
-* a ground atom, e.g. foobar(X,Y)
-* the name of a predicate, e.g. foobar
-* a ground formula, e.g. foobar(X,Y) ^ foobar(Y,X) (internal engine only) 
+* a ground atom, e.g. `foobar(X,Y)`
+* the name of a predicate, e.g. `foobar`
+* a ground formula, e.g. `foobar(X,Y) ^ foobar(Y,X)` (internal engine only) 
 
 The additional parameters include:
 
