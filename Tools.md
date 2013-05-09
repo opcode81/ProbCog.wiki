@@ -19,8 +19,8 @@ Once you have completed the [[Getting started tutorial|Getting started]], all of
 
 ## Markov Logic Networks
 
-* `mlnquery` - [[MLN Query Tool]]
-* `mlnlearn` - [[MLN Learning Tool]]
+* `mlnquery` - the [[MLN Query Tool]], a graphical inference tool
+* `mlnlearn` - the [[MLN Learning Tool]], a graphical learning tool
 * Command-line tools (invoke for usage instructions):
  * `MLN2WCSP` – converts a ground Markov random field to a weighted constraint satisfaction problem (for use with toulbar2)
  * `MLNinfer` – inference tool 
