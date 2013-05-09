@@ -1,0 +1,12 @@
+Here is a list of tutorials explaining how to use parts of the ProbCog toolbox:
+
+* [[Getting started]]
+* [[Representation Formalisms|Learn more about the representation formalisms]]
+* [[Making existing data accessible]]
+* [[Generating synthetic data]]
+* [[BLN learning tutorial|BLN modelling and learning tutorial]]
+* [[BLN inference tutorial]]
+* [[MLN tutorial]]
+* [[Scripting tutorial]]
+
+It may also be helpful to have a look at the [[Tools|tool descriptions]].
