@@ -4,7 +4,7 @@ Once you have completed the [[Getting started tutorial|Getting started]], all of
 
 ## Relational Data 
 
-* [[Database Generation|genDB Database Generator]]
+* `genDB` - the [[Database Generator|genDB Database Generator]] tool
 
 ## Bayesian Logic Networks 
 
