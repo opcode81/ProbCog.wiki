@@ -3,7 +3,7 @@ One of the most important practical issues when working with statistical relatio
 The '''SRLDB Library''' provides a unified data model for relational data, such that any required format (be it for MLNs or BLNs) can easily be generated. The representation of data in an SRLDB database object has several advantages:
 
 * Data can be saved to MLN, BLN/BLOG and Proximity databases.
-* Continuous values can be automatically discretized (using EM or k-menas clustering).
+* Continuous values can be automatically discretized (using EM or k-means clustering).
 * Data types can be automatically created and their domains built up (avoiding the need to provide explicit type and domain declarations).
 * Basic model declarations can be automatically generated from the database's data dictionary and need not be manually specified (for MLNs and BLNs)
 
