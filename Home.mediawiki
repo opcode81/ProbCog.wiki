@@ -11,4 +11,4 @@ Though ProbCog is a general-purpose software suite, it was designed with the par
 
 '''Acknowledgements'''
 
-This project is partly funded by the cluster of excellence [http://www.cotesys.org CoTeSys] (Cognition for Technical Systems) as part of the excellence initiative of the [http://www.dfg.de/en/ German Research Foundation, DFG].
+This project was partly funded by the cluster of excellence [http://www.cotesys.org CoTeSys] (Cognition for Technical Systems) as part of the excellence initiative of the [http://www.dfg.de/en/ German Research Foundation, DFG].
