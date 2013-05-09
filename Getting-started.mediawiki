@@ -1,0 +1,26 @@
+== Installation ==
+
+Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment and Python 2 (version 2.5 or newer)
+
+Step 1: '''Unpack the archive''' you downloaded (e.g. probcog1744.tar.gz) to an empty directory of your choice. For the remainder of the tutorial, we will refer to this directory as <tt>/path/to/probcog</tt>
+
+  mkdir /path/to/probcog
+  tar -xvzf probcog*.tar.gz --directory=/path/to/probcog/
+
+On Windows, use your favourite archiver (e.g. the free [http://www.7-zip.org/ 7-Zip]) to unpack.
+
+Step 2: '''Create the ProbCog applications''' by running the <tt>make_apps.py</tt> script:
+
+  cd /path/to/probcog
+  python make_apps.py
+
+This will create a number of executable shell scripts (executable .bat files on Windows) in the <tt>/path/to/probcog/apps</tt> directory.
+
+Step 3: '''Set up your environment'''
+
+When <tt>make_apps</tt> has finished creating the applications, it will tell you how to configure your environment. Simply follow the instructions that are given.
+
+== First Steps ==
+
+* To get a first impression, open a shell and go to <tt>/path/to/probcog/examples/alarm</tt>. Then run <tt>blnquery</tt> and <tt>mlnquery</tt> from there; these are the graphical inference tools for Bayesian logic networks (BLNs) and Markov logic networks (MLNs) respectively.
+* Familiarize yourself with the ProbCog [[Tools|tools]] and check out the various [[Tutorials|tutorials]]
