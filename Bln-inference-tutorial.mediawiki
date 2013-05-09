@@ -1,6 +1,6 @@
 == Inference in the University Model ==
 
-In this tutorial we show how to make inferences in the university model we introduced in the [[BLN learning tutorial]] using the [[BLN Query Tool]]. Inference can not only be used for probabilistic reasoning about unknown facts in the model but also for checking whether the created model behaves in a predicted and sound way. Therefore it is recommended to do some kind of [[#Sanity Checking|sanity checking]] after designing the model and learning its paramters from a training database. In this tutorial we will show some ways of checking the sanity of the university model we have defined in the learning tutorial and afterwards we will go into [[#Various Inferences|various inferences]].
+In this tutorial we show how to make inferences in the university model we introduced in the [[BLN learning tutorial]] using the [[BLN Query Tool]]. Inference can not only be used for probabilistic reasoning about unknown facts in the model but also for checking whether the created model behaves in a predicted and sound way. Therefore it is recommended to do some kind of sanity checking after designing the model and learning its paramters from a training database. In this tutorial we will show some ways of checking the sanity of the university model we have defined in the learning tutorial and afterwards we will go into various inferences.
 
 === Sanity Checking ===
 
