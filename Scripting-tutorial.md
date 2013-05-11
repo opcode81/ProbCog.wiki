@@ -149,7 +149,7 @@ The output:
 
 Because we specified `verbose=False`, the inference process does not produce any additional output.
 
-=== The QueryTool Wrapper ===
+### The QueryTool Wrapper 
 
 You can also make use of the MLN Query Tool's wrapper to make inference calls to all the engines that the tool supports.
 Here's an example that passes the same query to all three supported MLN inference engines:
