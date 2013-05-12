@@ -4,6 +4,11 @@ ProbCog comes with a Jython interpreter, which you can invoke as either `jython`
 For an optimized workflow, it may be desirable to script learning and inference processes such that they can, for example, easily be repeated as we obtain new data or as our models change.
 This page lists a few example scripts to give you an idea of how simple it really is.
 
+Contents:
+* [JyProbCog: A Unified Inference Interface for Jython](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial/#jyprobcog-a-unified-inference-interface-for-jython)
+* [MLN Inference Scripting with Python](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial/#mln-inference-scripting-with-python)
+* [BLN Inference Scripting with Jython](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial/#bln-inference-scripting-with-jython)
+
 ## JyProbCog: A Unified Inference Interface for Jython
 
 The ''jyprobcog'' library allows to conveniently script inference tasks, making use of the Java implementations of BLNs and MLNs (J-MLNs).
