@@ -5,9 +5,9 @@ For an optimized workflow, it may be desirable to script learning and inference 
 This page lists a few example scripts to give you an idea of how simple it really is.
 
 Contents:
-* [JyProbCog: A Unified Inference Interface for Jython](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial/#jyprobcog-a-unified-inference-interface-for-jython)
-* [MLN Inference Scripting with Python](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial/#mln-inference-scripting-with-python)
-* [BLN Inference Scripting with Jython](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial/#bln-inference-scripting-with-jython)
+* [JyProbCog: A Unified Inference Interface for Jython](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial#jyprobcog-a-unified-inference-interface-for-jython)
+* [MLN Inference Scripting with Python](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial#mln-inference-scripting-with-python)
+* [BLN Inference Scripting with Jython](https://github.com/opcode81/ProbCog/wiki/Scripting-tutorial#bln-inference-scripting-with-jython)
 
 ## JyProbCog: A Unified Inference Interface for Jython
 
