@@ -13,7 +13,7 @@
 
 === ProbCog Toolbox for Statistical Relational Learning and Reasoning === 
 
-* [http://www9.cs.tum.edu/~jain/dl.php?get=probcog Download the latest official release] (.tar.gz with source code and binaries) or get a checkout of the [http://www.github.com/opcode81/ProbCog development version from github]
+* [https://github.com/opcode81/ProbCog/releases Download an official release] or get the current [https://github.com/opcode81/ProbCog/archive/master.zip development version]
 * Take a look at the [[Getting started]] tutorial for installation instructions.
 
 === ROS Service for ProbCog Inference === 
