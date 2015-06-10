@@ -20,6 +20,6 @@
 
 ROS package that provides an inference service for the Java-based inference methods for MLNs and BLNs (for use with the [http://ros.org Robot Operating System, ROS])
 
-* [http://www9.cs.tum.edu/~jain/dl.php?get=ros_probcog Download] (.tar.gz)
+* [http://www.power-xs.net/opcode/nop/software/downloads/ros_probcog.tar.gz Download] (.tar.gz)
 * Extract the archive to an empty directory called ''probcog'' in your ROS workspace 
 * Read the README file to get started.
