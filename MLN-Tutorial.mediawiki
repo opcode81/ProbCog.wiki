@@ -18,7 +18,7 @@ and define a rule stating that cancer follows from smoking,
 
 and further model the symmetry of the friendship relation and its influence on smoking habits:
   
-  Friends(p1,p2) <=> Friends (p2,p2)
+  Friends(p1,p2) <=> Friends (p2,p1)
   Friends(p1,p2) => (Smokes(p1) <=> Smokes(p2))
 
 The last rule states that if two persons are friends, they either both smoke or both do not smoke.
