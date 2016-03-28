@@ -2,14 +2,14 @@
 
 Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment, Python 2 (version 2.5 or newer) and Apache Ant.
 
-Step 1: '''Unpack the archive''' you downloaded (e.g. probcog1744.tar.gz) to an empty directory of your choice. For the remainder of the tutorial, we will refer to this directory as <tt>/path/to/probcog</tt>
+Step 1: '''Go to the checkout directory''' or '''unpack the archive''' you downloaded (e.g. probcog1744.tar.gz) to an empty directory of your choice. For the remainder of the tutorial, we will refer to the directory as <tt>/path/to/probcog</tt>. To unpack:
 
   mkdir /path/to/probcog
   tar -xvzf probcog*.tar.gz --directory=/path/to/probcog/
 
 On Windows, use your favourite archiver (e.g. the free [http://www.7-zip.org/ 7-Zip]) to unpack.
 
-Step 2: Compile the Java sources using Apache Ant.
+Step 2: '''Compile the Java sources''' using Apache Ant.
 
   cd /path/to/probcog
   ant compile
