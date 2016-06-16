@@ -85,7 +85,7 @@ The university scenario contains several kinds of functions and predicates. The 
   random Grade grade(Student, Course); 
 ```
 
-These lines define the abstract random variables and their corresponding domains. For example, the line `random Grade grade(Student, Course); ` introduces the funtion `grade` which takes a entity of the types `Student` and `Course` and returns a value from the domain `Grade`.
+These lines define the abstract random variables and their corresponding domains. For example, the line `random Grade grade(Student, Course); ` introduces the function `grade` which takes an entity of the types `Student` and `Course` and returns a value from the domain `Grade`.
 
 The relations can be added to the model in two ways: We either define the relations as random predicates with a Boolean domain, e.g.
 
