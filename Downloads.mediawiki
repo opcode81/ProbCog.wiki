@@ -1,12 +1,13 @@
 == System Requirements ==
 
 * '''Supported platforms''':<br>The following platforms will work out of the box, but other platforms may work, too (see the readme file for more information)
-** Windows
+** Windows (32 and 64 bit)
 ** Linux (i386 and AMD64)
 ** MacOS X (32 and 64 bit)
 
-* '''Java''' 5 runtime environment (or newer)
-* '''Python''' 2 (version 2.5 or newer) with Tkinter installed.<br> Note: Tkinter is part of Python distributions by default on Windows. On Linux, use your package manager (e.g. on Ubuntu and Debian, the package is called "python-tk").
+* '''Java''' 9 runtime environment (or newer)
+* '''Python''' 2 (version 2.7 or newer) with Tkinter installed.<br> Note: Tkinter is part of Python distributions by default on Windows. On Linux, use your package manager if necessary (e.g. on Ubuntu and Debian, the package is called "python-tk").
+* '''Apache Maven''' 3.5 (or newer)
 
 == Software ==
 
