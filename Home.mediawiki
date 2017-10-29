@@ -6,6 +6,7 @@ Though ProbCog is a general-purpose software suite, it was designed with the par
 
 * [[Features]]
 * [[Downloads|Downloads and System Requirements]]
+* [[Getting started]]
 * [[Tools]]
 * [[Tutorials]]
 
