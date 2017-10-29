@@ -1,26 +1,25 @@
 == Installation ==
 
-Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment, Python 2 (version 2.5 or newer) and Apache Ant.
+Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment (Java 9 or newer), Python 2 (version 2.5 or newer) and Apache Maven (version 3.5 or newer).
 
-Step 1: '''Go to the checkout directory''' or '''unpack the archive''' you downloaded (e.g. probcog1744.tar.gz) to an empty directory of your choice. For the remainder of the tutorial, we will refer to the directory as <tt>/path/to/probcog</tt>. To unpack:
+Step 1: '''Go to the checkout directory''' or '''unpack the archive''' you downloaded to an empty directory of your choice. For the remainder of the tutorial, we will refer to the directory as <tt>/path/to/probcog</tt>. 
 
-  mkdir /path/to/probcog
-  tar -xvzf probcog*.tar.gz --directory=/path/to/probcog/
+Step 2: '''Configure the Maven POM for your platform'''
 
-On Windows, use your favourite archiver (e.g. the free [http://www.7-zip.org/ 7-Zip]) to unpack.
+  python configurePOM.py
 
-Step 2: '''Compile the Java sources''' using Apache Ant.
+Step 3: '''Compile the Java sources''' using Apache Ant.
 
   cd /path/to/probcog
-  ant compile
+  mvn compile
 
-Step 3: '''Create the ProbCog applications''' by running the <tt>make_apps.py</tt> script:
+Step 4: '''Create the ProbCog applications''' by running the <tt>make_apps.py</tt> script:
 
   python make_apps.py
 
 This will create a number of executable shell scripts (executable .bat files on Windows) in the <tt>/path/to/probcog/apps</tt> directory.
 
-Step 4: '''Set up your environment'''
+Step 5: '''Set up your environment'''
 
 When <tt>make_apps</tt> has finished creating the applications, it will tell you how to configure your environment. Simply follow the instructions that are given.
 
