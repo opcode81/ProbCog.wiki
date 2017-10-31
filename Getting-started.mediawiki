@@ -6,11 +6,11 @@ Step 1: '''Go to the checkout directory''' or '''unpack the archive''' you downl
 
 Step 2: '''Configure the Maven POM for your platform'''
 
+  cd /path/to/probcog
   python configurePOM.py
 
 Step 3: '''Compile the Java sources''' using Apache Ant.
 
-  cd /path/to/probcog
   mvn compile
 
 Step 4: '''Create the ProbCog applications''' by running the <tt>make_apps.py</tt> script:
