@@ -1,12 +1,12 @@
 == Learning and Inference in Markov Logic Networks ==
 
-This tutorial will explain how to learn the parameters of a Markov logic network from a training database and how to use to resulting model to answer queries. We will make use of the well-known ''smoking scenario'' as used by Richardson and Domingos.
+This tutorial will explain how to learn the parameters of a Markov logic network from a training database and how to use to resulting model to answer queries. We will make use of the well-known ''smokers'' scenario as used by Richardson and Domingos.
 
 We work in the <tt>examples/smokers</tt> directory.
 
-=== The Smoking Scenario ===
+=== The Smokers Scenario ===
 
-The Smoking scenario models the dependencies between smoking and having cancer. Moreover, we consider the social network induced by a ''friends'' relation. We thus define the following predicates:
+The Smoking scenario models the dependencies between smoking and having cancer. Moreover, we consider the social network induced by a ''friends'' relation. We thus define the following predicates,
 
   Smokes(person)
   Cancer(person)
@@ -83,4 +83,4 @@ We can also use MC-SAT for this model and evidence databse. We set the maximum n
   0.548800  Smokes(Ann) v Smokes(Bob)
   0.245000  Smokes(Bob)
 
-We observe that MC-Sat gives us reasonable approximations results (compared to the exact solution calculated above) for this evidence database.
+We observe that MC-Sat gives us reasonable approximate results (compared to the exact solution calculated above) for this evidence database.
