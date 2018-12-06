@@ -12,27 +12,27 @@ Once you have completed the [["Getting started" tutorial|Getting started]], all 
 * `blnlearn` - the [[BLN Learning Tool]], graphical learning tool 
 * `netEd` - the [[Network Editor]], a graphical editor for fragment networks
 * Command-line tools (invoke for usage instructions)
- * `BLNinfer` – BLN inference
- * `BLN2MLN` – converts BLNs to MLNs
- * `BLNprintCPT` – format a BLN's fragment conditional probability table for printing using LaTeX
- * `learnABL` – learn's BLN fragment CPTs from data
+  * `BLNinfer` – BLN inference
+  * `BLN2MLN` – converts BLNs to MLNs
+  * `BLNprintCPT` – format a BLN's fragment conditional probability table for printing using LaTeX
+  * `learnABL` – learn's BLN fragment CPTs from data
 
 ## Markov Logic Networks
 
 * `mlnquery` - the [[MLN Query Tool]], a graphical inference tool
 * `mlnlearn` - the [[MLN Learning Tool]], a graphical learning tool
 * Command-line tools (invoke for usage instructions):
- * `MLN2WCSP` – converts a ground Markov random field to a weighted constraint satisfaction problem (for use with toulbar2)
- * `MLNinfer` – inference tool 
+  * `MLN2WCSP` – converts a ground Markov random field to a weighted constraint satisfaction problem (for use with toulbar2)
+  * `MLNinfer` – inference tool 
 
 ## Bayesian Networks
 
 * `bnquery` - the [[Bayesian Network Query Tool]], a graphical inference tool
 * Command-line tools:
- * `BNinfer` – inference tool
- * `BNsaveAs` – re-saves network files in different formats
- * `BNprintCPT` – formats CPTs for printing using LaTeX
- * `BNlistCPTs` – prints a network's CPTs to stdout
+  * `BNinfer` – inference tool
+  * `BNsaveAs` – saves a network file in a different format
+  * `BNprintCPT` – formats CPTs for printing using LaTeX
+  * `BNlistCPTs` – prints a network's CPTs to stdout
 
 ## Other Command-Line Tools 
 
