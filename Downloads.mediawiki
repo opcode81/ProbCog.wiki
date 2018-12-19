@@ -14,7 +14,7 @@
 
 === ProbCog Toolbox for Statistical Relational Learning and Reasoning === 
 
-* [https://github.com/opcode81/ProbCog/releases Download an official release] or get the current [https://github.com/opcode81/ProbCog/archive/master.zip development version]
+* It is recommended to use the current [https://github.com/opcode81/ProbCog/archive/master.zip development version], though there are some [https://github.com/opcode81/ProbCog/releases old releases] 
 * Take a look at the [[Getting started]] tutorial for installation instructions.
 
 === ROS Service for ProbCog Inference === 
