@@ -1,6 +1,6 @@
 == Learning and Inference in Markov Logic Networks ==
 
-This tutorial will explain how to learn the parameters of a Markov logic network from a training database and how to use to resulting model to answer queries. We will make use of the well-known ''smokers'' scenario as used by Richardson and Domingos.
+This tutorial will explain how to learn the parameters of a Markov logic network from a training database and how to use to resulting model to answer queries. We will make use of the well-known ''smokers'' scenario as used by Richardson and Domingos. We assume that the reader is familiar with the [[MLN Syntax]].
 
 We work in the <tt>examples/smokers</tt> directory.
 
