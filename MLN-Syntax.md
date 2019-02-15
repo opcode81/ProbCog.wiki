@@ -75,8 +75,8 @@ A database file may contain:
 
 * **Comments** (C++-style, as above)
 * **Positive and negative ground literals**, e.g. `myPred(A,B) or !myPred(A,B)`
-* **Soft evidence on ground atoms**, e.g. `0.6 myPred(A,B)`
-    Note that soft evidence is supported only by PyMLNs and only when using an inference or learning algorithm that supports soft evidence (e.g. MC-SAT, which corresponds to MC-SAT-PC when using soft evidence) and IPFP-M. 
+* **Soft evidence on ground atoms**, e.g. `0.6 myPred(A,B)`\
+    Note that soft evidence is supported only by PyMLNs and only when using an inference or learning algorithm that supports soft evidence (e.g. MC-SAT, which corresponds to MC-SAT-PC when using soft evidence) and IPFP-M.\
     Note that soft evidence on non-atomic formulas can be handled using *posterior probability constraints* (see above).
 * **Domain extensions**
     Specified using the same syntax as domain declarations (see above); useful if you want to define constants without making any statements about them.
