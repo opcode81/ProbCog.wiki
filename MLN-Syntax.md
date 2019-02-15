@@ -1,5 +1,3 @@
-# MLN Syntax
-
 ## General conventions
 
 * All constant symbols that aren't integers must begin with an upper-case letter
