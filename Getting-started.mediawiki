@@ -1,12 +1,13 @@
 == Installation ==
 
-Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment (Java 9 or newer), Python 2 (version 2.5 or newer) and Apache Maven (version 3.5 or newer).
+Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment (Java 9 or newer), Python 2 (version 2.7) and Apache Maven (version 3.5 or newer).
 
 Step 1: '''Go to the clone directory''' or '''unpack the archive''' you downloaded to an empty directory of your choice. For the remainder of the tutorial, we will refer to the directory as <tt>/path/to/probcog</tt>. 
 
+  cd /path/to/probcog
+
 Step 2: '''Configure the Maven POM for your platform'''
 
-  cd /path/to/probcog
   python configurePOM.py
 
 Step 3: '''Compile the Java sources''' using Maven.
