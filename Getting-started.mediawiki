@@ -6,7 +6,7 @@
 
   conda env create -f environment.yml
 
-and subsequently activate the environment. (Alternatively, have a Python 2.7 installation (the python executable being your PATH) with the required dependencies listed in environment.yml.)
+and subsequently activate the environment. (Alternatively, have a Python 2 installation ready, the <tt>python</tt> executable being your PATH, with the required dependencies listed in environment.yml.)
 
 '''Step 1: Go to the directory where cloned ProbCog or unpacked the archive''' you downloaded to an empty directory of your choice. We shall refer to the directory as <tt>/path/to/probcog</tt>. 
 
