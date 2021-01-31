@@ -1,26 +1,32 @@
 == Installation ==
 
-Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment (Java 9 or newer), Python 2 (version 2.7) and Apache Maven (version 3.5 or newer).
+Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment, Apache Maven and Conda (or a Python 2.7 installation).
 
-Step 1: '''Go to the clone directory''' or '''unpack the archive''' you downloaded to an empty directory of your choice. For the remainder of the tutorial, we will refer to the directory as <tt>/path/to/probcog</tt>. 
+'''Step 1: Configure the Python virtual environment''' via conda
+
+  conda env create -f environment.yml
+
+and subsequently activate the environment. (Alternatively, have a Python 2.7 installation (the python executable being your PATH) with the required dependencies listed in environment.yml.)
+
+'''Step 1: Go to the directory where cloned ProbCog or unpacked the archive''' you downloaded to an empty directory of your choice. We shall refer to the directory as <tt>/path/to/probcog</tt>. 
 
   cd /path/to/probcog
 
-Step 2: '''Configure the Maven POM for your platform'''
+'''Step 2: Configure the Maven POM for your platform'''
 
   python configurePOM.py
 
-Step 3: '''Compile the Java sources''' using Maven.
+'''Step 3: Compile the Java sources''' using Maven.
 
   mvn compile
 
-Step 4: '''Create the ProbCog applications''' by running the <tt>make_apps.py</tt> script:
+'''Step 4: Create the ProbCog applications''' by running the <tt>make_apps.py</tt> script:
 
   python make_apps.py
 
-This will create a number of executable shell scripts (executable .bat files on Windows) in the <tt>/path/to/probcog/apps</tt> directory.
+This will create a number of executable shell scripts (or executable .bat files on Windows) in the <tt>/path/to/probcog/apps</tt> directory.
 
-Step 5: '''Set up your environment'''
+'''Step 5: Configure your environment'''
 
 When <tt>make_apps</tt> has finished creating the applications, it will tell you how to configure your environment. Simply follow the instructions that are given.
 
