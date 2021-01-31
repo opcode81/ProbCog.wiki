@@ -6,7 +6,7 @@
 ** MacOS X (32 and 64 bit)
 
 * '''Java''' 9 runtime environment (or newer)
-* '''Python''' 2 (version 2.7 or newer) with Tkinter installed.<br> Note: Tkinter is part of Python distributions by default on Windows. On Linux, use your package manager if necessary (e.g. on Ubuntu and Debian, the package is called "python-tk").
+* '''Conda''' for the Python venv installation (or a Python 2.7 installation) 
 * '''Apache Maven''' 3.5 (or newer)
 
 == Software ==
