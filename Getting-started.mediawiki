@@ -1,6 +1,6 @@
 == Installation ==
 
-Step 0: Make sure you have all the [[Downloads|required components]] installed; in particular, the Java runtime environment, Apache Maven and Conda (or a Python 2.7 installation).
+'''Step 0: Make sure you have all the [[Downloads|required components]] installed'''; in particular, the Java runtime environment, Apache Maven and Conda (or a Python 2.7 installation).
 
 '''Step 1: Configure the Python virtual environment''' via conda
 
